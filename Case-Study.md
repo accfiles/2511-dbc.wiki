@@ -7,6 +7,8 @@ https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout01-Pre.zip
 
 
 ## Breakout Session #2 Pre-session downloads
+https://202511-dbc.s3.us-east-1.amazonaws.com/02-mpF4RF/Breakout02-Pre_Batchfile.bat
+https://202511-dbc.s3.us-east-1.amazonaws.com/02-mpF4RF/Breakout02-Pre.zip
 
 
 Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
