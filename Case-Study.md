@@ -23,7 +23,9 @@ https://202511-dbc.s3.us-east-1.amazonaws.com/03-DYJQkA/Breakout03-Pre.zip
 
 
 ## Breakout Session #3 Mid-session downloads
+https://202511-dbc.s3.us-east-1.amazonaws.com/03-v7YGDj/Breakout03-Mid_Batchfile.bat  
 
+https://202511-dbc.s3.us-east-1.amazonaws.com/03-v7YGDj/Breakout03-Mid.zip  
 
 
 ## Breakout Session #4 Pre-session downloads
