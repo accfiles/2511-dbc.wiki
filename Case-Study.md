@@ -1,15 +1,15 @@
 # Case study links
 
 ## Breakout Session #1 Pre-session downloads
-https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout+1+Student+Guide.pdf
+https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout+1+Student+Guide.pdf<br>
 
-https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout01-Pre_Batchfile.bat
+https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout01-Pre_Batchfile.bat<br>
 
 https://202511-dbc.s3.us-east-1.amazonaws.com/01-XbhYue/Breakout01-Pre.zip  
 
 
 ## Breakout Session #2 Pre-session downloads
-https://202511-dbc.s3.us-east-1.amazonaws.com/02-mpF4RF/Breakout02-Pre_Batchfile.bat 
+https://202511-dbc.s3.us-east-1.amazonaws.com/02-mpF4RF/Breakout02-Pre_Batchfile.bat<br>
 
 https://202511-dbc.s3.us-east-1.amazonaws.com/02-mpF4RF/Breakout02-Pre.zip  
 
