@@ -53,6 +53,9 @@ https://202511-dbc.s3.us-east-1.amazonaws.com/07-xTnrY4/Breakout07-Pre.zip
   
 
 ## Breakout Session #8 Pre-session downloads
+https://202511-dbc.s3.us-east-1.amazonaws.com/08-oWePjW/Breakout08-Pre_Batchfile.bat 
+
+https://202511-dbc.s3.us-east-1.amazonaws.com/08-oWePjW/Breakout08-Pre.zip  
 
 
 ## Breakout Session #8 Post-session downloads
