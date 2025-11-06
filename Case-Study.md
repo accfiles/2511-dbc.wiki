@@ -46,7 +46,11 @@ https://202511-dbc.s3.us-east-1.amazonaws.com/06-ZGbEcd/Breakout06-Pre.zip  �
 
 
 ## Breakout Session #7 Pre-session downloads
+https://202511-dbc.s3.us-east-1.amazonaws.com/07-xTnrY4/Breakout07-Pre_Batchfile.bat 
 
+https://202511-dbc.s3.us-east-1.amazonaws.com/07-xTnrY4/Breakout07-Pre.zip  
+
+  
 
 ## Breakout Session #8 Pre-session downloads
 
